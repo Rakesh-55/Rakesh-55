@@ -47,7 +47,7 @@ The application separates an unsaved preview from authenticated persistence. The
 
 ## Real sample: east-facing 2 BHK
 
-The following screenshots were captured from the deployed application using its 30 × 40 ft full-plot sample.
+The following screenshots were captured from the deployed application using its 30 × 40 ft full-plot sample with authorized watermark-free access.
 
 | Sample input or result | Value |
 | --- | --- |
@@ -66,11 +66,11 @@ The application also reported one furniture-fit item requiring attention. The sc
 
 ### Interactive 3D preview
 
-![Interactive 3D rendering of the same plan, free-preview watermark visible](../assets/lumina-3d.jpg)
+![Interactive 3D rendering of the same plan](../assets/lumina-3d.jpg)
 
 ### First-person walkthrough
 
-Explore the same generated layout at eye level, with room-scale navigation, lighting controls and a minimap. The free-preview watermark is visible in the captured application.
+Explore the same generated layout at eye level, with room-scale navigation, lighting controls and a minimap.
 
 ![First-person interior walkthrough of the same plan](../assets/lumina-walkthrough.jpg)
 
