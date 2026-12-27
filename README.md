@@ -1,7 +1,5 @@
 <p align="center"><img src="./assets/banner.svg" alt="Rakesh Busa — Frontend Developer and AI Application Development" width="100%"></p>
 
-<h3 align="center"><a href="https://vastu-ai-planner.vercel.app">🚀 Explore Lumina AI Floor Planner — Live Demo ↗</a></h3>
-
 ## About
 
 Frontend developer with 3+ years of professional experience maintaining large-scale White Label web platforms. I build responsive interfaces, integrate APIs, automate repetitive engineering workflows, and develop AI-assisted applications.
@@ -10,12 +8,9 @@ Frontend developer with 3+ years of professional experience maintaining large-sc
 
 ## Featured work
 
-### Lumina — AI Floor Planner
+### Lumina — AI Floor Planner · [Live Demo ↗](https://vastu-ai-planner.vercel.app)
 
 An independent application combining deterministic floor-plan generation, AI integration and interactive architectural visualization.
-
-> ### [🚀 LAUNCH LIVE DEMO ↗](https://vastu-ai-planner.vercel.app)
-> Try AI floor-plan generation, interactive 2D and 3D visualization, and virtual walkthroughs.
 
 | Engineering area | Implementation |
 | --- | --- |
