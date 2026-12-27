@@ -10,7 +10,11 @@ Frontend developer with 3+ years of professional experience maintaining large-sc
 
 ### Lumina — AI Floor Planner · [View Project ↗](https://vastu-ai-planner.vercel.app)
 
-An independent application combining deterministic floor-plan generation, AI integration and interactive architectural visualization.
+An independent residential planning application combining deterministic floor-plan generation, AI-assisted workflows, Vastu-aware validation and interactive architectural visualization.
+
+| Dimensioned 2D plan | Interactive 3D view |
+| :---: | :---: |
+| ![Lumina dimensioned 2D plan](./assets/lumina-2d.jpg) | ![Lumina interactive 3D preview](./assets/lumina-3d.jpg) |
 
 | Engineering area | Implementation |
 | --- | --- |
@@ -20,9 +24,9 @@ An independent application combining deterministic floor-plan generation, AI int
 | Persistence | PostgreSQL, Prisma and Supabase |
 | Quality | Automated validation and Playwright testing |
 
-[Read the technical overview](./projects/lumina.md)
+**[Read the engineering case study ↗](./projects/lumina.md)** — architecture, validation, rendering and a real sample plan.
 
-The application source is private. This public overview describes the project without exposing proprietary code or infrastructure.
+Source code remains private; the live application and public case study are available for review.
 
 ## Technology stack
 
@@ -50,15 +54,8 @@ The application source is private. This public overview describes the project wi
 
 Scalable React and Next.js architecture · AI application engineering · Workflow automation · Interactive 3D web experiences
 
-## Development activity
-
-- [GitHub contributions and activity](https://github.com/Rakesh-55?tab=overview)
-- [Public repositories](https://github.com/Rakesh-55?tab=repositories)
-
-<sub>Public GitHub activity may not reflect work in private repositories.</sub>
-
 ## Connect
 
-[GitHub](https://github.com/Rakesh-55)
+[LinkedIn ↗](https://www.linkedin.com/in/rakesh-busa-124610204/)
 
 Open to frontend engineering and AI application development opportunities.
