@@ -52,10 +52,10 @@ Scalable React and Next.js architecture · AI application engineering · Workflo
 
 ## Development activity
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=Rakesh-55&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="Public GitHub statistics for Rakesh-55"></p>
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Rakesh-55&amp;theme=github-dark&amp;hide_border=true" alt="GitHub contribution activity graph"></p>
+- [GitHub contributions and activity](https://github.com/Rakesh-55?tab=overview)
+- [Public repositories](https://github.com/Rakesh-55?tab=repositories)
 
-<sub>Public activity widgets may not reflect private repository work.</sub>
+<sub>Public GitHub activity may not reflect work in private repositories.</sub>
 
 ## Connect
 
