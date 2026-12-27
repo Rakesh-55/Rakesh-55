@@ -20,7 +20,7 @@ An independent application combining deterministic floor-plan generation, AI int
 | Persistence | PostgreSQL, Prisma and Supabase |
 | Quality | Automated validation and Playwright testing |
 
-[Read the technical overview](./projects/lumina.md)
+**[Visit Lumina — Live website](https://vastu-ai-planner.vercel.app)** · [Read the technical overview](./projects/lumina.md)
 
 The application source is private. This public overview describes the project without exposing proprietary code or infrastructure.
 
