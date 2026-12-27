@@ -68,6 +68,12 @@ The application also reported one furniture-fit item requiring attention. The sc
 
 ![Interactive 3D rendering of the same plan, free-preview watermark visible](../assets/lumina-3d.jpg)
 
+### First-person walkthrough
+
+Explore the same generated layout at eye level, with room-scale navigation, lighting controls and a minimap. The free-preview watermark is visible in the captured application.
+
+![First-person interior walkthrough of the same plan](../assets/lumina-walkthrough.jpg)
+
 ## Engineering decisions
 
 - **Deterministic geometry:** Explicit constraints make generation and validation testable.

@@ -12,9 +12,9 @@ Frontend developer with 3+ years of professional experience maintaining large-sc
 
 An independent residential planning application combining deterministic floor-plan generation, AI-assisted workflows, Vastu-aware validation and interactive architectural visualization.
 
-| Dimensioned 2D plan | Interactive 3D view |
-| :---: | :---: |
-| ![Lumina dimensioned 2D plan](./assets/lumina-2d.jpg) | ![Lumina interactive 3D preview](./assets/lumina-3d.jpg) |
+| Dimensioned 2D plan | Interactive 3D view | First-person walkthrough |
+| :---: | :---: | :---: |
+| ![Lumina dimensioned 2D plan](./assets/lumina-2d.jpg) | ![Lumina interactive 3D preview](./assets/lumina-3d.jpg) | ![Lumina first-person walkthrough](./assets/lumina-walkthrough.jpg) |
 
 | Engineering area | Implementation |
 | --- | --- |
