@@ -8,7 +8,7 @@ Frontend developer with 3+ years of professional experience maintaining large-sc
 
 ## Featured work
 
-### Lumina — AI Floor Planner · [View Project ↗](https://vastu-ai-planner.vercel.app)
+### Lumina — AI Floor Planner · [View Project ↗](https://vastu-ai-planner.vercel.app) · [Project Video ↗](./assets/lumina-showcase.mp4)
 
 An independent residential planning application combining deterministic floor-plan generation, AI-assisted workflows, Vastu-aware validation and interactive architectural visualization.
 
